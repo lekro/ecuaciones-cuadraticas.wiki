@@ -6,7 +6,7 @@ You can access the 6 posts with the links below:
 
 _Se puede acceder las 6 entradas con los siguientes enlaces:_
 
-1. [Justificación: ¿Cómo hacer programas útiles para el ordenador?][1]
+1. [[Justificación: ¿Cómo hacer programas útiles para el ordenador?]]
 2. El proceso de diseño y definir la pregunta (1/5)
 3. Hacer un esquema de programación y planear la programa (2/5)
 4. Preparar eclipse y actualmente hacer la programa (3/5)
