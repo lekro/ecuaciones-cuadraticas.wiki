@@ -1,1 +1,1 @@
--> [Regresar a la página principal](Home) <-
+<center>[Regresar a la página principal](Home)</center>
