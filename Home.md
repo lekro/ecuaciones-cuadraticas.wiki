@@ -17,4 +17,4 @@ Note that since this was a project for spanish class, the content didn't matter 
 
 _Por ser un projecto de la clase de español, los contenidos no importaban tan como la presentación, así que sea importante verificar lo que dijo en las entradas._
 
-[1]: Justificación: ¿Cómo hacer programas útiles para el ordenador?
+[1]: https://github.com/lekro/ecuaciones-cuadraticas/wiki/Justificaci%C3%B3n:-%C2%BFC%C3%B3mo-hacer-programas-%C3%BAtiles-para-el-ordenador%3F
