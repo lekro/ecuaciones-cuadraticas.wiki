@@ -2,19 +2,19 @@ Ahora, vamos a probar la programa.
 
 Podemos hacer esto en Eclipse con un boton:
 
-eclipse4.png
+![eclipse 4](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/eclipse4.png)
 
 El interfaz de EcuacionesGUI.java se aparece:
 
-eclipse5.png
+![eclipse 5](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/eclipse5.png)
 
 Podemos introducir los números y hacer clic en "Resolver" y la computadora calcula las soluciones:
 
-test1.png
-test2.png
-test3.png
-test4.png
-test5.png
+[t1](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test1.png)
+[t2](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test2.png)
+[t3](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test3.png)
+[t4](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test4.png)
+[t5](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test5.png)
 
 Estos son solamente 5 de las posibilidades. Se necesita probar la programa con todas las posibilidades para asegurar que no haya errores de programación.
 
