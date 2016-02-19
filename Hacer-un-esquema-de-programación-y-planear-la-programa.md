@@ -2,7 +2,7 @@ Ahora, tenemos la pregunta: ¿Cómo se puede buscar soluciones para ecuaciones c
 
 También tenemos el método: la fórmula cuadratica.
 
-![x = (b +/- sqrt(b^2 - 4ac)) / 2a][https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/quadratic.png]
+![x = (b +/- sqrt(b^2 - 4ac)) / 2a](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/quadratic.png)
 
 Vamos a hacer una esquema para la programa. Necesitamos 2 partes:
 
