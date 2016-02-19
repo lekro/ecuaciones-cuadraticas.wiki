@@ -10,11 +10,15 @@ El interfaz de EcuacionesGUI.java se aparece:
 
 Podemos introducir los números y hacer clic en "Resolver" y la computadora calcula las soluciones:
 
-[t1](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test1.png)
-[t2](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test2.png)
-[t3](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test3.png)
-[t4](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test4.png)
-[t5](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test5.png)
+![t1](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test1.png)
+
+![t2](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test2.png)
+
+![t3](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test3.png)
+
+![t4](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test4.png)
+
+![t5](https://github.com/lekro/ecuaciones-cuadraticas/blob/master/img/test5.png)
 
 Estos son solamente 5 de las posibilidades. Se necesita probar la programa con todas las posibilidades para asegurar que no haya errores de programación.
 
