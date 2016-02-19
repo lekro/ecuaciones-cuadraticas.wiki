@@ -1,1 +1,1 @@
-[Regresar ^^](Home)
+[Regresar a la página principal](Home)
