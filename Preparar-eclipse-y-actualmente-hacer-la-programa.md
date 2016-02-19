@@ -16,12 +16,14 @@ Ahora se puede usar Eclipse en español. Vamos a completar todo el código así.
 
 [Todo el código][repo]
 
-Ecuaciones.java
+[Ecuaciones.java][ecuaciones]
 
-EcuacionesGUI.java
+[EcuacionesGUI.java][ecuacionesgui]
 
 Fuentes:
 
 http://www.taringa.net/post/info/14578761/Cambiar-Idioma-de-Eclipse-a-Espanol.html
 
 [repo]: https://github.com/lekro/ecuaciones-cuadraticas
+[ecuaciones]: https://github.com/lekro/ecuaciones-cuadraticas/src/lekro/ecuaciones/Ecuaciones.java
+[ecuacionesgui]: https://github.com/lekro/ecuaciones-cuadraticas/src/lekro/ecuaciones/EcuacionesGUI.java
