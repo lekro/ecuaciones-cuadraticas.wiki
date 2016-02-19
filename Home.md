@@ -12,3 +12,7 @@ _Se puede acceder las 6 entradas con los siguientes enlaces:_
 4. Preparar eclipse y actualmente hacer la programa (3/5)
 5. Probar la programa y eliminar errores (4/5)
 6. Empaquetear la programa (5/5)
+
+Note that since this was a project for spanish class, the content didn't matter as much as the presentation, so be wary of following anything I said in the posts.
+
+_Por ser un projecto de la clase de español, los contenidos no importaban tan como la presentación, así que sea importante verificar lo que dijo en las entradas._
