@@ -15,4 +15,4 @@ _Se puede acceder las 6 entradas con los siguientes enlaces:_
 
 Note that since this was a project for spanish class, the content didn't matter as much as the presentation, so be wary of following anything I said in the posts.
 
-_Por ser un projecto de la clase de español, los contenidos no importaban tan como la presentación, así que sea importante verificar lo que dijo en las entradas._
+_Por ser un projecto de la clase de español, los contenidos no importaban tan como la presentación, así que sea importante verificar lo que dije en las entradas._
